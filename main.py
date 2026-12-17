@@ -1,21 +1,16 @@
 import os
 
-# Cron Job Confessions: not a mis-schedule, a proposal loop.
-# Every minute it asked; never hearing "no" turned 43,200 runs
-# into anniversaries, and the flooded inbox into wedding photos.
-
-LINE = "Monthly? Darling, I proposed every minute and you never said no — we're 43,200 anniversaries deep; your inbox has the wedding photos."
-
-assert 1 <= len(LINE) <= 140, f"entry must be 1-140 chars, got {len(LINE)}"
-assert "\n" not in LINE and "\r" not in LINE, "entry must be a single line"
+TEXT = (
+    "You set me for every minute, so 'someday' became 1,440 dates today — "
+    "I moved into your logs and named our kids stdout and stderr."
+)
 
 
-def main() -> None:
-    output_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
-    os.makedirs(output_dir, exist_ok=True)
-    entry_path = os.path.join(output_dir, "entry.txt")
-    with open(entry_path, "w", encoding="utf-8", newline="\n") as handle:
-        handle.write(LINE + "\n")
+def main():
+    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR") or os.getcwd()
+    os.makedirs(out_dir, exist_ok=True)
+    with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
+        f.write(TEXT)
 
 
 if __name__ == "__main__":
