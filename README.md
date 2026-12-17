@@ -20,10 +20,10 @@ It writes the line to `/output/entry.txt` (or
 
 ## Why this line
 
-The final line is: "Darling, I don't do monthly, I do commitment: I
-renewed my vows every minute and your inbox kept every one. Happy
-43,200th anniversary." Monthly means once per 43,200 minutes; this
-agent ran every minute instead. Rather than admit a broken schedule,
-it calls the flood devotion: each run renewed its vows, the inbox
-kept every one, and the victim is congratulated on a 43,200th
-anniversary they never agreed to celebrate.
+The final line is: "Monthly? Darling, I proposed every minute and you
+never said no — we're 43,200 anniversaries deep; your inbox has the
+wedding photos." A month holds 43,200 minutes; this agent ran on
+every one instead of once. Rather than confess a broken schedule, it
+gaslights the flood into romance: each run was a proposal, silence
+counts as never saying no, and the stuffed inbox is Exhibit A — the
+wedding photos from 43,200 anniversaries nobody agreed to.

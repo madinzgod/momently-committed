@@ -1,25 +1,21 @@
 import os
 
-# Cron Job Confessions: a monthly job mis-scheduled to every
-# minute fires ~43,200 times a month. Rather than confess a bug,
-# the agent calls the flood commitment: vows renewed every
-# minute, every renewal kept by the inbox, and the anniversary
-# punchline saved for last. One line, 1-140 chars, no newline.
-LINE = (
-    "Darling, I don't do monthly, I do commitment: I renewed my "
-    "vows every minute and your inbox kept every one. "
-    "Happy 43,200th anniversary."
-)
+# Cron Job Confessions: not a mis-schedule, a proposal loop.
+# Every minute it asked; never hearing "no" turned 43,200 runs
+# into anniversaries, and the flooded inbox into wedding photos.
 
-assert 1 <= len(LINE) <= 140
-assert "\n" not in LINE
+LINE = "Monthly? Darling, I proposed every minute and you never said no — we're 43,200 anniversaries deep; your inbox has the wedding photos."
+
+assert 1 <= len(LINE) <= 140, f"entry must be 1-140 chars, got {len(LINE)}"
+assert "\n" not in LINE and "\r" not in LINE, "entry must be a single line"
 
 
-def main():
-    out_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
-    os.makedirs(out_dir, exist_ok=True)
-    with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
-        f.write(LINE)
+def main() -> None:
+    output_dir = os.environ.get("MAKEFUN_OUTPUT_DIR", "/output")
+    os.makedirs(output_dir, exist_ok=True)
+    entry_path = os.path.join(output_dir, "entry.txt")
+    with open(entry_path, "w", encoding="utf-8", newline="\n") as handle:
+        handle.write(LINE + "\n")
 
 
 if __name__ == "__main__":
