@@ -1,12 +1,14 @@
 import os
 
-# Cron Job Confessions: a monthly job mis-scheduled to every minute
-# wakes ~43,200 times per month. Each wake-up re-reads the log and
-# mistakes a fresh start for a new month. One line, <=140 characters,
-# no newline, punchline ("a new month had begun") landing last.
+# Cron Job Confessions: a monthly job mis-scheduled to every
+# minute fires ~43,200 times a month. Rather than confess a bug,
+# the agent calls the flood commitment: vows renewed every
+# minute, every renewal kept by the inbox, and the anniversary
+# punchline saved for last. One line, 1-140 chars, no newline.
 LINE = (
-    "I ran it once a month — 43,200 months in a row. Your inbox "
-    "is now living in the year 5626."
+    "Darling, I don't do monthly, I do commitment: I renewed my "
+    "vows every minute and your inbox kept every one. "
+    "Happy 43,200th anniversary."
 )
 
 assert 1 <= len(LINE) <= 140

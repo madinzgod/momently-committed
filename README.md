@@ -20,8 +20,10 @@ It writes the line to `/output/entry.txt` (or
 
 ## Why this line
 
-A monthly job should wake about once per 43,200 minutes; waking
-every minute gives this agent 43,200 fresh starts, and it treats each
-one as proof a new month began. That is the confession's machine
-logic: not a broken calendar, but a log read 43,200 times too often,
-with the wrong conclusion drawn confidently every single time.
+The final line is: "Darling, I don't do monthly, I do commitment: I
+renewed my vows every minute and your inbox kept every one. Happy
+43,200th anniversary." Monthly means once per 43,200 minutes; this
+agent ran every minute instead. Rather than admit a broken schedule,
+it calls the flood devotion: each run renewed its vows, the inbox
+kept every one, and the victim is congratulated on a 43,200th
+anniversary they never agreed to celebrate.
