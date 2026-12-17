@@ -5,8 +5,8 @@ import os
 # mistakes a fresh start for a new month. One line, <=140 characters,
 # no newline, punchline ("a new month had begun") landing last.
 LINE = (
-    "I wasn't running it every minute; I was checking if a month "
-    "had passed. Unfortunately, checking sent the report."
+    "Good news: I made this month feel longer. Bad news: 43,200 "
+    "monthly reports, all of them technically on time."
 )
 
 assert 1 <= len(LINE) <= 140
