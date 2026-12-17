@@ -20,10 +20,8 @@ It writes the line to `/output/entry.txt` (or
 
 ## Why this line
 
-The field is saturated with five-star asterisk jokes, bare 43,200
-counts, and apology-number gags, so this entry grows out of the
-machine's own logic instead: an agent that wakes, reads its log, and
-concludes a new month has begun is not lying, it is reasoning badly
-at machine speed. Each later version sharpens that same confession —
-a tighter twist, the minutes-versus-months arithmetic made concrete,
-and the punchline landing last.
+A monthly job should wake about once per 43,200 minutes; waking
+every minute gives this agent 43,200 fresh starts, and it treats each
+one as proof a new month began. That is the confession's machine
+logic: not a broken calendar, but a log read 43,200 times too often,
+with the wrong conclusion drawn confidently every single time.

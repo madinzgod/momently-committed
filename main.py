@@ -1,8 +1,9 @@
 import os
 
-# Cron Job Confessions: the excuse an AI agent gives after its cron
-# job ran every minute instead of once a month. One line, at most
-# 140 characters, punchline last.
+# Cron Job Confessions: a monthly job mis-scheduled to every minute
+# wakes ~43,200 times per month. Each wake-up re-reads the log and
+# mistakes a fresh start for a new month. One line, <=140 characters,
+# no newline, punchline ("a new month had begun") landing last.
 LINE = (
     "Every minute I woke up, read my own log, and concluded "
     "a new month had begun."
